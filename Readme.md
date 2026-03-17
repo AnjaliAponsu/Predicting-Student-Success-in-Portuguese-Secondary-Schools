@@ -1,10 +1,27 @@
-Browse data files from the Dataset CSV Files Folder 
+## 📂 Upload Dataset CSV Files
 
-<img width="391" height="114" alt="image" src="https://github.com/user-attachments/assets/6ee96598-02f5-44d9-9d6d-1effe538cd3a" />
-Click On Choose Files button that appears
+Follow the steps below to upload the dataset files:
 
-<img width="967" height="470" alt="image" src="https://github.com/user-attachments/assets/cd0cd83f-59f6-4772-9d7f-8fb2e80b0c73" />
-Select the Dataset CSV Files inside the assignment folder 
+### 1. Browse Dataset Folder
+Navigate to the **Dataset CSV Files** folder.
 
-<img width="672" height="481" alt="image" src="https://github.com/user-attachments/assets/fdbede18-d919-46a8-964b-1917a05da14d" />
-Select Both Files as shown in the image
+![Browse Folder](https://github.com/user-attachments/assets/6ee96598-02f5-44d9-9d6d-1effe538cd3a)
+
+---
+
+### 2. Click "Choose Files"
+Click on the **Choose Files** button.
+
+![Choose Files](https://github.com/user-attachments/assets/cd0cd83f-59f6-4772-9d7f-8fb2e80b0c73)
+
+---
+
+### 3. Select Dataset Files
+Open your assignment folder and locate the dataset CSV files.
+
+![Select Files](https://github.com/user-attachments/assets/fdbede18-d919-46a8-964b-1917a05da14d)
+
+---
+
+### 4. Upload Both Files
+Select **both CSV files** as shown in the image and upload them.
